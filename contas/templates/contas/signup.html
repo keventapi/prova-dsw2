@@ -10,6 +10,7 @@
     </header>
 
     <form class="formulario" method="post">
+        {% csrf_token %}
         {{ form.as_div }}
         <div class="acoes">
             <button class="botao" type="submit">Cadastrar</button>

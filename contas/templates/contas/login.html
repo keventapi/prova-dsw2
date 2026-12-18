@@ -10,6 +10,7 @@
     </header>
 
     <form class="formulario" method="post">
+        {% csrf_token %}
         {{ form.as_div }}
         <input type="hidden" name="next" value="{{ next }}">
         <div class="acoes">

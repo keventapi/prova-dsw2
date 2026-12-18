@@ -120,6 +120,14 @@ STATIC_URL = 'static/'
 STATICFILES_DIRS = [BASE_DIR / 'static']
 
 
+MEDIA_ROOT = BASE_DIR / "media"
+MEDIA_URL = "media/"
+
+LOGIN_REDIRECT_URL = "projetos:index"
+LOGIN_URL = "contas:login"
+LOGOUT_REDIRECT_URL = "projetos:index"
+
+
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
 
